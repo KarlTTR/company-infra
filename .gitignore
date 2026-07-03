@@ -1,0 +1,20 @@
+# Игнорируем секреты и чувствительные данные
+*.key
+*.pem
+*.crt
+id_rsa
+id_rsa.pub
+*.env
+secrets/
+.
+.vault_password
+# игнорируем временные и логи
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+#Игнорируем каталоги с бекапами и runtime-данными
+backups/
+temp/
+.terraform/
